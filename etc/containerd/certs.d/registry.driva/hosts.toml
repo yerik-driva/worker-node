@@ -1,0 +1,4 @@
+server = "http://registry.driva"
+
+[host."http://registry.driva"]
+  capabilities = ["pull", "resolve", "push"]
